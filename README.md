@@ -75,7 +75,7 @@ Add interactive filters for real-time scenario testing.
 Expand dataset for more generalized insights.
 
 Deeshanshi Sahu
-📧 deeshanshisahu2907@gmail.com
-💼 https://www.linkedin.com/in/deeshanshi-sahu-92332b240/
-🔗 https://www.linkedin.com/in/deeshanshi-sahu-92332b240/
+Gmail: deeshanshisahu2907@gmail.com
+Linkedin:  https://www.linkedin.com/in/deeshanshi-sahu-92332b240/
+Github Repo: https://www.linkedin.com/in/deeshanshi-sahu-92332b240/
 📊 Passionate about Data Analytics | Power BI | SQL
